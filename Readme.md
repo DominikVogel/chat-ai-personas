@@ -8,7 +8,7 @@ Persona: Klimaschutzmanagerin, die ihre Stelle verlässt und berichten soll, was
 
 Anleitung: https://github.com/gwdg/chat-ai-personas
 
-Verfügbare Modelle: https://docs.hpc.gwdg.de/services/ai-services/chat-ai/models/index.html
+Verfügbare Modelle: [https://docs.hpc.gwdg.de/services/ai-services/chat-ai/models/index.html](https://docs.ai.gwdg.de/services/chat-ai/usage/models/index.html)
 
 Genaue Modellbezeichnung: https://docs.hpc.gwdg.de/services/ai-services/saia/index.html#api-model-names
 
