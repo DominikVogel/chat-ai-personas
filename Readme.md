@@ -12,4 +12,6 @@ Verfügbare Modelle: [https://docs.hpc.gwdg.de/services/ai-services/chat-ai/mode
 
 Genaue Modellbezeichnung: https://docs.hpc.gwdg.de/services/ai-services/saia/index.html#api-model-names
 
+Links zur Nutzung: https://chat-ai.academiccloud.de/chat?import=https://raw.githubusercontent.com/DominikVogel/chat-ai-personas/refs/heads/main/XXX.json
+
 Anmerkung: Gemma hat nicht funktioniert.
